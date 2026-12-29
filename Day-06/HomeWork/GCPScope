@@ -1,1 +1,26 @@
+* Google Cloud Platform (GCP) *
 
+1. GCP Scope and Resource Hierarchy GCP uses a hierarchy to organize resources and manage access permissions.
+
+ Google Cloud (GCP) Hierarchy -
+
+ Google Cloud Organization
+        |
+        └── Folders
+                |
+                └── Projects
+                        |
+                        └── Resources
+                              |
+                              ├── Compute Engine
+                              ├── Cloud Storage
+                              ├── VPC Network
+                              ├── Cloud SQL
+                              └── Other Resources
+
+                              
+1. Organization: Represents the whole company.
+2. Folders: Organize departments or teams.
+3. Projects: Manage applications and cloud resources.
+4. Resources: Actual services like VM, Storage, and Database.
+* Example A company can create folders for HR, IT, and Finance and manage their cloud projects separately.
