@@ -1,0 +1,5 @@
+﻿ResourceGroupName,Location,Owner,Environment
+Sarthak-DEV-rg,centralindia,Sarthak,DEV
+Sarthak-TEST-rg,centralindia,Sarthak,TEST
+Sarthak-PROD-rg,centralindia,Sarthak,PROD
+SarthakK-UAT-rg,centralindia,Sarthak,UAT
